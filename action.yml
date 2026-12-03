@@ -4,6 +4,10 @@ branding:
   icon: 'award'
   color: 'purple'
 inputs:
+  upload-bit-log:
+    description: "Upload Bit debug log as a GitHub Actions artifact"
+    required: false
+    default: 'false'
   package-manager:
     description: 'The package manager to use for dependency installation'
     required: false
@@ -25,5 +29,5 @@ inputs:
   use-overrides:
     description: 'Add dependencies from lane to the package.json "overrides" property'
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
